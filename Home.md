@@ -25,7 +25,9 @@ PXchfonに関する情報源
         0.7f版に基づく。`\diruni`を使うとUnicode文字を“何でも”使うことができる件。
       * [PXchfon の新しいやつ（v0.8）](http://d.hatena.ne.jp/zrbabbler/20170203/1486139244)  
         0.8版に基づく。“仕様的ナニカ”変更、および、単純ファイルプリセット機能（`*NAME`）の話。
-      * PXchfon の新しいやつ（v0.9）
-        0.9版に基づく。Unicode直接入力の解説、および、`directunicode*`オプションの話。
+      * [pxchfon の directunicode について語ってみる](http://d.hatena.ne.jp/zrbabbler/20170409/1491752241)
+        0.9版に基づく。Unicode直接入力の解説、`directunicode*`オプションの話。
+      * [PXchfon の新しいやつ（v0.9）](http://d.hatena.ne.jp/zrbabbler/20170412/1491944752)  
+        0.9版に基づく。`directunicode*`の使用例、非推奨のプリセットで警告。
 
       
