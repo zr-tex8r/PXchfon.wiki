@@ -4,6 +4,9 @@ PXchfonに関する情報源
   * En toi Pythmeni tes TeXnopoleos［電脳世界の奥底にて］
       * [PXchfon パッケージ](http://zrbabbler.sp.land.to/pxchfon.html)  
         0.5版（2010年）に基づく。キホン的な使い方はあまり変わっていないが、プリセットの名前の多くは変更されているので注意。
+  * Qiita
+      * [upLaTeX文書で源ノ明朝／Noto Serif CJKを簡単に使う方法（最新のdvipdfmxとpxchfonを使用）](http://qiita.com/zr_tex8r/items/9dfeafecca2d091abd02)  
+        1.0版に基づく。
   * マクロツイーター
       * [PXchfon で 2004JIS する件について](http://d.hatena.ne.jp/zrbabbler/20130407/1365333895)  
         0.6a版に基づく。`prefer2004jis`の解説。
@@ -29,5 +32,5 @@ PXchfonに関する情報源
         0.9版に基づく。Unicode直接入力の解説、`directunicode*`オプションの話。
       * [PXchfon の新しいやつ（v0.9）](http://d.hatena.ne.jp/zrbabbler/20170412/1491944752)  
         0.9版に基づく。`directunicode*`の使用例、非推奨のプリセットで警告。
-      * [PXchfon の新しいやつ（v1.0）](http://d.hatena.ne.jp/zrbabbler/20170617/1497682168)
+      * [PXchfon の新しいやつ（v1.0）](http://d.hatena.ne.jp/zrbabbler/20170617/1497682168)  
         1.0版に基づく。sourcehan系のプリセット。`unicode*`オプション。非推奨プリセットの廃止。
