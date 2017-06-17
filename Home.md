@@ -29,5 +29,5 @@ PXchfonに関する情報源
         0.9版に基づく。Unicode直接入力の解説、`directunicode*`オプションの話。
       * [PXchfon の新しいやつ（v0.9）](http://d.hatena.ne.jp/zrbabbler/20170412/1491944752)  
         0.9版に基づく。`directunicode*`の使用例、非推奨のプリセットで警告。
-
-      
+      * [PXchfon の新しいやつ（v1.0）](http://d.hatena.ne.jp/zrbabbler/20170617/1497682168)
+        1.0版に基づく。sourcehan系のプリセット。`unicode*`オプション。非推奨プリセットの廃止。
